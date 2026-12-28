@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: Folder View
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.ctime
+        direction: ASC

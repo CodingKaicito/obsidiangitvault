@@ -1,0 +1,2 @@
+- Watch evangelion vid on youtube and rewatch it
+- 

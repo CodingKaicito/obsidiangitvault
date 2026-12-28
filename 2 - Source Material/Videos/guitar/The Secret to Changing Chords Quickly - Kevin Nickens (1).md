@@ -1,0 +1,3 @@
+https://youtu.be/jqs-M67fw7I?si=RifI9rhRoBglzFn4
+
+- Set the metronome to however fast you can go and switch between 2 chords in 1/4 time. Once you strum the note though, mute it on the second beat and use the time to change chords. Be able to play this where you are outside your comfort zone but still be near-perfect. Finish your practice session by playing in a tempo that you know you cannot play.

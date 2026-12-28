@@ -1,0 +1,17 @@
+# Artists
+- The sonics - American garage rock band
+- The boredoms - Japanese rock band
+- Meat puppets - American rock band
+- Jawbreaker - American punk rock band
+- Quiet riot - American heavy metal band
+- 
+
+# Albums
+- Hit it or quit it - Riot Girl
+- Deep six compilation 
+- Step on a bug - U-men
+- 
+
+# Songs
+- 
+

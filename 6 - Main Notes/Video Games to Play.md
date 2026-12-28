@@ -1,0 +1,8 @@
+- Elden Ring
+- Cyberpunk 2077
+- The Last of Us 1/2
+- RDR2
+- Disco Elysium
+- This War of Mine
+- Nier Automata
+- Undertale

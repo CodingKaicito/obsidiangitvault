@@ -1,0 +1,3 @@
+He is dead, and therefore more beautiful than anyone alive. You might say he is love itself. For you see... he will not hate, nor kill, nor steal. Don't you find that wonderful? His body will be abandoned here... and his flesh will feed the beasts and insects. He will be blown about by the wind... and pelted by the rain... and he will not raise a single word in complaint. It is death that completes a man.
+
+WILLIBALD

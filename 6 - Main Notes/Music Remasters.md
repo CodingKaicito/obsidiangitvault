@@ -1,0 +1,89 @@
+
+# Remaster Tracking
+
+- [x] A Tribe Called Quest — *Midnight Marauders* — 1997 Remastered Reissue
+- [x] A Tribe Called Quest — *The Low End Theory* — 1997 Remastered Reissue
+- [x] Agent Orange — *Living in Darkness* — 40th Anniversary Remaster (2018)
+- [x] Bad Brains — *Rock for Light* — 2021 ORG Remaster
+- [x] The Cardigans — *First Band on the Moon* — 2019 Remaster
+- [x] Circle Jerks — *Group Sex* — 40th Anniversary Edition (2020)
+- [x] The Clash — *London Calling* — 40th Anniversary Remaster (2019)
+- [x] The Clash — *Sandinista!* — Remastered Edition (2013)
+- [ ] The Clash — *Combat Rock + The People's Hall* — 2022 Edition; remastered album tracks
+- [ ] The Clash — *Give 'Em Enough Rope* — 2013 Remaster
+- [ ] The Clash — *The Clash* — 2013 Remaster
+- [x] Cocteau Twins — *Blue Bell Knoll* — 2014 Remaster
+- [x] Cocteau Twins — *Heaven or Las Vegas* — 2004 Remaster
+- [x] Crass — *Penis Envy* — Crassical Collection Remaster (2020)
+- [x] Crass — *Stations of the Crass* — Crassical Collection Remaster (2020)
+- [x] Crass — *The Feeding of the 5000* — Crassical Collection Remaster (2020)
+- [x] The Cure — *Disintegration* — 2010 Remaster
+- [x] The Cure — *Kiss Me Kiss Me Kiss Me* — 2006 Remaster
+- [x] The Cure — *Pornography* — 2005 Deluxe Edition; verify whether the original album audio was remastered
+- [x] The Cure — *Seventeen Seconds* — 2006 Remaster
+- [x] The Damned — *Damned Damned Damned* — 30th Anniversary Edition (2007)
+- [x] David Bowie — *The Rise and Fall of Ziggy Stardust and the Spiders from Mars* — 40th Anniversary Remaster (2012)
+- [ ] David Bowie - ALaddin Sain - 2013 remaster
+- [ ] DAvid Bowie - Space oddity - 2015 remaster
+- [ ] David Bowi - Hunky DOry - 2015 remaster
+- [ ] David Bowie - The mAN HWo SOld the worlfd - 2015 remaster
+- [x] Dead Kennedys — *Fresh Fruit for Rotting Vegetables* — 2026 Remaster
+- [x] Dead Kennedys — *Plastic Surgery Disasters* — 2001 Remastered Edition
+- [x] Derek and the Dominos — *Layla and Other Assorted Love Songs* — 50th Anniversary Remaster
+- [x] DJ Shadow — *Endtroducing.....* — 20th Anniversary Endtrospective Remaster (2016)
+- [x] Enigma — *MCMXC a.D.* — 2021 Remaster
+- [x] Fugazi - Repeater + 3 songs - 2009
+- [ ] Gang of Four — *Entertainment!* — 2021 Remaster
+- [ ] Germs — *(MIA) The Complete Anthology* — 2020 Remastered Vinyl Reissue
+- [x] The Goo Goo Dolls — *Dizzy Up the Girl* — 2015 Remastered Edition
+- [x] Hole — *Celebrity Skin* — 2026 Vinyl Remaster
+- [ ] Hum — *You'd Prefer an Astronaut* — 2023 Reissue; remastered by Ryan Smith
+- [x] Iggy & The Stooges — *Raw Power* — “Search and Destroy” (2023 Remaster), Bowie Mix
+- [x] Imogen Heap — *Speak for Yourself* — 20th Anniversary Remaster (2025)
+- [x] Jeff Buckley — *Grace* — 2004 Legacy Remastered Edition
+- [x] Joy Division — *Unknown Pleasures* — 2019 Digital Remaster
+- [x] Kate Bush — *Hounds of Love* — 2018 Remaster
+- [x] Kate Bush — *Never for Ever* — 2018 Remaster
+- [x] Keane — *Hopes and Fears* — 20th Anniversary Remaster (2024)
+- [x] The Kinks — *Face to Face* — 2011 Deluxe Edition
+- [x] Marvin Gaye — *What's Going On* — 50th Anniversary Remaster
+- [x] Massive Attack — *Mezzanine* — 2019 Remaster
+- [x] MC5 — *Back in the USA* — identify the exact Japanese remastered release
+- [x] MF DOOM — *Operation: Doomsday* — 2015 Remastered Edition
+- [x] Mindless Self Indulgence — *You'll Rebel to Anything* — Expanded & Remastered (2008)
+- [x] Minor Threat — *Minor Threat* — 2008 Dischord Vinyl Remaster
+- [x] Minor Threat — *Out of Step* — 2008 Dischord Vinyl Remaster
+- [x] Mott the Hoople — *All the Young Dudes* — 2006 Columbia Legacy Remaster
+- [x] Mott the Hoople — *All the Young Dudes* — 50th Anniversary Remastered Edition (2023)
+- [x] Muse — *Origin of Symmetry XX Anniversary RemiXX* — 2021; remix and remaster
+- [x] Nine Inch Nails — *Pretty Hate Machine* — 2010 Remaster
+- [x] Nirvana — *Incesticide* — 2017 25th Anniversary Remastered Edition
+- [x] Nirvana — *In Utero* — 30th Anniversary Remaster (2023)
+- [x] Nirvana - MTV Unplugged in NY - 25th Anniversary
+- [x] Nirvana — *Nevermind* — 30th Anniversary Remaster (2021)
+- [x] The Only Ones — *The Only Ones* — 2009 Remastered Edition
+- [ ] Operation Ivy — *Energy* — 2007 Remaster
+- [x] The Pharcyde — *Bizarre Ride II the Pharcyde* — 2017 Digitally Remastered Edition
+- [x] Pink Floyd — *Meddle* — 2016 Remaster
+- [x] Pixies — *Surfer Rosa* — 2007 Remaster
+- [x] Porcupine Tree — *Fear of a Blank Planet* — 2024 Remaster
+- [x] Portishead — *Dummy* — 2014 Reissue
+- [x] Public Enemy — *It Takes a Nation of Millions to Hold Us Back* — 1995 Remaster
+- [x] Radiohead — *OK Computer OKNOTOK 1997–2017* — 2017 Edition
+- [x] Rage Against the Machine — *Rage Against the Machine* — 2016 Anniversary Remaster
+- [ ] The Replacements — *Let It Be* — 2025 Remaster
+- [x] Rudimentary Peni — *Death Church* — 2021 Remaster
+- [x] Sex Pistols — *Never Mind the Bollocks, Here's the Sex Pistols* — 40th Anniversary Remaster (2017)
+- [x] Slowdive — *Souvlaki* — 2010 Cherry Red Remastered Reissue
+- [x] The Smiths — *Hatful of Hollow* — 2011 Marr Remaster
+- [x] The Smiths — *The Queen Is Dead* — 2017 Remaster
+- [x] Soda Stereo — *Canción animal* — 2007 Remaster
+- [x] Sonic Youth — *Dirty* — 2003 Deluxe Edition
+- [x] Spiritualized — *Ladies and Gentlemen We Are Floating in Space* — 2021 Fat Possum Edition
+- [x] Suicidal Tendencies — *Suicidal Tendencies* — 2008 25th Anniversary Remaster
+- [x] Sweet Trip — *Velocity : Design : Comfort* — 2014 Bandcamp Version
+- [x] Talking Heads — *Remain in Light* — 2005 Remaster
+- [x] Titãs — *Cabeça Dinossauro* — 2012 Edition
+- [x] Weezer — *Weezer (Blue Album)* — 2024 Remaster
+- [x] Wire — *154* — 2006 Remastered Edition
+- [ ] Young Marble Giants — *Colossal Youth* — 2007 Remastered Deluxe Edition
