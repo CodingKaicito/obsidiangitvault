@@ -6,7 +6,7 @@ P - Procedural: any information that tells you *how* something should be execute
 A- Analogous: information related to something you already have prior knowledge about. Critiquing is best.
 C - Conceptual: Mapping is best, do it as you read
 E - Evidence: used as examples to prove a conceptual point. Store and rehearse is best.
-R - Reference: information that doesn't change your understanding.
+R - Reference: information that doesn't change your understanding. Store and rehearse is best.
 
 
 
