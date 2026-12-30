@@ -11,6 +11,7 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 
 ## Media Literacy
 - Check the source of what you are reading (where, who, why)
+- Who benefits from this text?
 - 
 
 
