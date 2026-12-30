@@ -7,7 +7,7 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 - Ask questions while you are reading
 - Find meaning in the book (what the book means to you)
 - Talk to others about the book (book club, buddy read, watch/create book videos)
-- 
+- Have something to say about the book
 - 
 
 
