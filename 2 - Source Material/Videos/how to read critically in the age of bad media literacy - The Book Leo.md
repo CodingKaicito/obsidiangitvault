@@ -8,6 +8,9 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 - Find meaning in the book (what the book means to you)
 - Talk to others about the book (book club, buddy read, watch/create book videos)
 - Have something to say about the book
+
+## Media Literacy
+- Check the source of what you are reading (where, who, why)
 - 
 
 
