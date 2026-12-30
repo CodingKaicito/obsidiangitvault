@@ -5,7 +5,9 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 - Imagine other people's perspectives about the book
 - Use your personal, critical, and contextual lenses.
 - Ask questions while you are reading
-- Find meaning in the book - what the book means to you
+- Find meaning in the book (what the book means to you)
+- Talk to others about the book
+- 
 - 
 
 
