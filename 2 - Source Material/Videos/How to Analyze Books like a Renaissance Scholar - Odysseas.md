@@ -12,5 +12,5 @@ For Ex:
 (maybe only do this part if you thought it had an impact on you)
 
 - Make atomic notes on each idea
-- 
+- Make atomic notes on the foundational ideas, 
 
