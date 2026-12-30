@@ -4,7 +4,7 @@ https://youtu.be/okHkUIW46ks?si=I6qv90AqZkfC2nfM
 
 P - Procedural: any information that tells you *how* something should be executed. Practicing it is best.
 A- Analogous: information related to something you already have prior knowledge about. Critiquing is best.
-C - 
+C - Conceptual: 
 E
 R
 
