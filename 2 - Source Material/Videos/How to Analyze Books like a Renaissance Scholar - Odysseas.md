@@ -7,9 +7,8 @@ page #
 "quote"
 thoughts
 
+For Ex:
+![[How-to-Analyze-Books-like-a-Renaissance-Scholar_17-45 1.png]]
 
-
-
-
-
+- 
 
