@@ -14,4 +14,6 @@ For Ex:
 - Make atomic notes on each idea
 - When you make atomic notes, go beyond the source notes and expand on the idea past the text.
 - Make atomic notes on the foundational ideas, recurring themes, and personal thoughts.
+- When you finish an atomic note, link it in the references column
+- 
 
