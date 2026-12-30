@@ -15,6 +15,7 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 - Identify what is missing - what is not being said?
 - Compare perspectives
 - Differentiate between facts and opinions
+- Find contradictions
 - 
 
 
