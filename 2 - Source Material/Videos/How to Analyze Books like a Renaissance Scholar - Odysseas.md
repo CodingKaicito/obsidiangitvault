@@ -11,5 +11,6 @@ For Ex:
 ![[How-to-Analyze-Books-like-a-Renaissance-Scholar_17-45 1.png]]
 (maybe only do this part if you thought it had an impact on you)
 
+- Make atomic notes on each idea
 - 
 
