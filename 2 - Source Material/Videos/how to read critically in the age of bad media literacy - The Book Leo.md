@@ -2,6 +2,7 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 
 - You can critically read any book
 - Don't try to read really fast / have a reading goal
+- Imagine other people's perspectives about the book
 - 
 
 
