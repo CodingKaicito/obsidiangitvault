@@ -4,6 +4,7 @@ https://youtu.be/O5axQ_yy3MA?si=kFNebSr24mUpr-FG
 - Don't try to read really fast / have a reading goal
 - Imagine other people's perspectives about the book
 - Use your personal, critical, and contextual lenses.
+- Ask questions while you are reading
 
 
 
