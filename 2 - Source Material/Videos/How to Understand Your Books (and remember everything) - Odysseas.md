@@ -6,4 +6,5 @@ Write book reviews about:
 3. Core Themes
 4. Writing Style
 5. Who's it for
-6. What 
+6. What you loved
+7. 
