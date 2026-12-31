@@ -7,4 +7,6 @@ Write book reviews about:
 4. Writing Style
 5. Who's it for
 6. What you loved
-7. 
+7. Difficulty
+
+- 
