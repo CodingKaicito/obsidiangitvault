@@ -8,5 +8,3 @@ Write book reviews about:
 5. Who's it for
 6. What you loved
 7. Difficulty
-
-- 
