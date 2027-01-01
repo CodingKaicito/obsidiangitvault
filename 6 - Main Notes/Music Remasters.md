@@ -55,7 +55,7 @@
 - [x] Nirvana — *Incesticide* — 2017 25th Anniversary Remastered Edition
 - [x] Nirvana — *In Utero* — 30th Anniversary Remaster (2023)
 - [x] Nirvana - MTV Unplugged in NY - 25th Anniversary
-- [x] Nirvana — *Nevermind* — Devonshire mix
+- [x] Nirvana — *Nevermind* — super deluxe Devonshire mix
 - [x] The Only Ones — *The Only Ones* — 2009 Remastered Edition
 - [ ] Operation Ivy — *Energy* — 2007 Remaster
 - [x] The Pharcyde — *Bizarre Ride II the Pharcyde* — 2017 Digitally Remastered Edition
