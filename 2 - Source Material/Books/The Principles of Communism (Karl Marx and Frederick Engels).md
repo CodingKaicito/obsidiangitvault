@@ -41,7 +41,7 @@ Compare this graph with the graph at #5 to see how as population increases, weal
 
 23 - Communism will lead to the disappearance of religion (China in mid 1900's?)
 
-24 - 
+
 
 
 
