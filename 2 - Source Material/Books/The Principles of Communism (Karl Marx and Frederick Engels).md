@@ -37,7 +37,7 @@ Compare this graph with the graph at #5 to see how as population increases, weal
 
 21 - wtf does this mean i feel like it is misogynistic
 
-
+22 - Commu
 
 
 
