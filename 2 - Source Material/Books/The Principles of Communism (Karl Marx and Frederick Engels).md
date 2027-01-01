@@ -37,7 +37,9 @@ Compare this graph with the graph at #5 to see how as population increases, weal
 
 21 - wtf does this mean i feel like it is misogynistic
 
-22 - Commu
+22 - Communism will lead to the mixing of the nationalities ... smh?
+
+23 - Communism will lead to the disappearance of religion (CHina)
 
 
 
