@@ -22,11 +22,6 @@
 - [x] The Cure — *Pornography* — 2005 Deluxe Edition; verify whether the original album audio was remastered
 - [x] The Cure — *Seventeen Seconds* — 2006 Remaster
 - [x] The Damned — *Damned Damned Damned* — 30th Anniversary Edition (2007)
-- [x] David Bowie — *The Rise and Fall of Ziggy Stardust and the Spiders from Mars* — 40th Anniversary Remaster (2012)
-- [ ] David Bowie - ALaddin Sain - 2013 remaster
-- [ ] DAvid Bowie - Space oddity - 2015 remaster
-- [ ] David Bowi - Hunky DOry - 2015 remaster
-- [ ] David Bowie - The mAN HWo SOld the worlfd - 2015 remaster
 - [x] Dead Kennedys — *Fresh Fruit for Rotting Vegetables* — 2026 Remaster
 - [x] Dead Kennedys — *Plastic Surgery Disasters* — 2001 Remastered Edition
 - [x] Derek and the Dominos — *Layla and Other Assorted Love Songs* — 50th Anniversary Remaster
@@ -60,7 +55,7 @@
 - [x] Nirvana — *Incesticide* — 2017 25th Anniversary Remastered Edition
 - [x] Nirvana — *In Utero* — 30th Anniversary Remaster (2023)
 - [x] Nirvana - MTV Unplugged in NY - 25th Anniversary
-- [x] Nirvana — *Nevermind* — 30th Anniversary Remaster (2021)
+- [x] Nirvana — *Nevermind* — Devonshire mix
 - [x] The Only Ones — *The Only Ones* — 2009 Remastered Edition
 - [ ] Operation Ivy — *Energy* — 2007 Remaster
 - [x] The Pharcyde — *Bizarre Ride II the Pharcyde* — 2017 Digitally Remastered Edition
