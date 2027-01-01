@@ -33,7 +33,7 @@ Compare this graph with the graph at #5 to see how as population increases, weal
 
 19 - The communist revolution must take place simultaneously in all major countries for it to succeed and thrive. It will be a universal revolution.
 
-20 - The money of private capitalists would be distributed to the proletariat. Society will produce what is needed, changing people's jobs if necessary.
+20 - The money of private capitalists would be distributed to the proletariat. Society will produce what is needed, changing people's jobs if necessary.3
 
 
 
