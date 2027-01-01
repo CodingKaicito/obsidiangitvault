@@ -1,4 +1,5 @@
 
+- Set clear goals
 - 
 
 
