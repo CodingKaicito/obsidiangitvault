@@ -15,7 +15,7 @@
 - Deep six compilation 
 - Step on a bug - U-men
 - The damned damned damned
-- Death of a party girl
+- Death of a party girl tv girl
 - nightlife 2016
 - Survival of the fattest action pact
 - 12 rods split personalities
@@ -38,6 +38,7 @@
 - cocteau twins blue bell knoll
 - cocteau twins heaven or las vegas
 - tame impala the slow rush
+- crisis like sheep led to slaughter
 - 
 
 # Songs
