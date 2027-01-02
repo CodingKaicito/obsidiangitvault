@@ -57,6 +57,8 @@
 - esprit 200 electronics
 - fang landshark
 - gang of four entertainment
+- glass animals ho ]w to be a human being
+- grimes visions
 - 
 
 # Songs
