@@ -120,6 +120,7 @@
 - rip no te muevas
 - radiohead in rainbows disk 2, pablo honey, hail to the thief
 - ratos de porao crucificados pelo sistema
+- reincidentes sol y rabia
 - 
 - 
 
