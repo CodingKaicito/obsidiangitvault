@@ -118,7 +118,8 @@
 - porcupine tree fear of a blank planet
 - punch nothing lasts
 - rip no te muevas
-- radiohead in rainbows disk 2, pablo honey
+- radiohead in rainbows disk 2, pablo honey, hail to the thief
+- ratos de porao crucificados pelo sistema
 - 
 - 
 
