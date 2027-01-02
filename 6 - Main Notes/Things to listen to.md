@@ -5,6 +5,8 @@
 - Jawbreaker - American punk rock band
 - Quiet riot - American heavy metal band
 - a tribe called quest
+- bikini kill
+- black flag
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -20,6 +22,9 @@
 - Agen orange living in darkness
 - whos been sleeping in my brain alien sex friend
 - anti-nowhere league we are the league
+- bad brains i against i
+- bad religion the empire strikes first
+- bikini kill rejecvt all american
 - 
 
 # Songs
