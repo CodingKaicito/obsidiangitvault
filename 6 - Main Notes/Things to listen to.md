@@ -132,7 +132,10 @@
 - sidney gish no gods allowed
 - slayer undisputed attitude
 - slowdive souvlaki
-- 
+- social distortion mommys little monster
+- soda stereo cancion animal
+- sonic youth dirty
+- soziedad alkoholika
 - 
 
 # Songs
