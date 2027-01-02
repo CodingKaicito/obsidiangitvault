@@ -71,6 +71,8 @@
 - janes addiction ritual de lo habitual
 - joji ballads 1
 - joy division unknown pleasures
+- kak de luxe las concionas medetitas
+- karne cruda incombustiles
 - 
 
 # Songs
