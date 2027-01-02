@@ -13,6 +13,8 @@
 - desert sand feels warm at night 
 - ekkstacy
 - enjoy
+- eyedress
+- 
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -52,6 +54,7 @@
 - enigma 1990 mcmxc ad
 - eskorbuto anti todo
 - esprit 200 electronics
+- fang landshark
 - 
 
 # Songs
