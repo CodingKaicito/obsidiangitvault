@@ -29,6 +29,7 @@
 - portishead
 - primus
 - propgandhi
+- puzzle
 - 
 - 
 # Albums
@@ -115,6 +116,7 @@
 - pixies surfer rosa
 - poison idea darby crash rides again
 - porcupine tree fear of a blank planet
+- punch nothing lasts
 - 
 - 
 
