@@ -16,6 +16,7 @@
 - eyedress
 - germs
 - loli in early 20s
+- lucki
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -76,6 +77,7 @@
 - kavnisky outrun
 - kraut an adjustment to society
 - kinoue64 nichijou shometsu
+- london after midngiht - violent acts of beauty
 - 
 
 # Songs
