@@ -30,6 +30,9 @@
 - boa twilight
 - born against the rebel sound of shit and failure
 - chilifuish gambino camp
+- chris issak heart shaoped world
+- christ vs warhol dissent
+- ciccatriz inadaptos
 - 
 
 # Songs
