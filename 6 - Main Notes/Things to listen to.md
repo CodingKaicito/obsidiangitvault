@@ -12,6 +12,7 @@
 - deftones
 - desert sand feels warm at night 
 - ekkstacy
+- enjoy
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -49,7 +50,6 @@
 - earth crisis firestorm
 - ekatarina velika llubav 
 - enigma 1990 mcmxc ad
-- enjoy deepcuts
 - 
 
 # Songs
