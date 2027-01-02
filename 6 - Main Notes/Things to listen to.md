@@ -35,6 +35,9 @@
 - the cramps
 - the cure
 - relisten to the drums
+- the expelled
+- the exploited
+- 
 - 
 # Albums
 - Hit it or quit it - Riot Girl
