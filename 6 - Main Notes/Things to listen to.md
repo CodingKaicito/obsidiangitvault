@@ -26,7 +26,11 @@
 - nine inch nails
 - NOFX
 - novuelle vague
-
+- portishead
+- primus
+- propgandhi
+- 
+- 
 # Albums
 - Hit it or quit it - Riot Girl
 - Deep six compilation 
@@ -110,7 +114,8 @@
 - pink floyd meddle
 - pixies surfer rosa
 - poison idea darby crash rides again
-- porcupine tree fear of a blanket
+- porcupine tree fear of a blank planet
+- 
 - 
 
 # Songs
