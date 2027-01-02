@@ -8,6 +8,7 @@
 - bikini kill
 - black flag
 - blvck hippe
+- codigo neurotico 
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -36,7 +37,6 @@
 - circle jersk group sex
 - cocteau twins blue bell knoll
 - cocteau twins heaven or las vegas
-- 
 
 # Songs
 - 
