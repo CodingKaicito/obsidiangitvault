@@ -28,7 +28,8 @@
 - black midi calvacade
 - blood and roses same as it ever was
 - boa twilight
-- born against the 
+- born against the rebel sound of shit and failure
+- 
 
 # Songs
 - 
