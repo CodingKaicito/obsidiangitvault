@@ -37,7 +37,8 @@
 - circle jersk group sex
 - cocteau twins blue bell knoll
 - cocteau twins heaven or las vegas
+- tame impala the slow rush
+- 
 
 # Songs
-- 
 
