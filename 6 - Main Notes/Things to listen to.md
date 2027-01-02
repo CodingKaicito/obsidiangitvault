@@ -7,6 +7,7 @@
 - a tribe called quest
 - bikini kill
 - black flag
+- blvck hippe
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -26,7 +27,8 @@
 - bad religion the empire strikes first
 - black midi calvacade
 - blood and roses same as it ever was
-- 
+- boa twilight
+- born against the 
 
 # Songs
 - 
