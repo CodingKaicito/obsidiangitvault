@@ -7,6 +7,6 @@
 - The Sacred Five: Work for five minutes or longer if you want, while your dopamine is full. This is the flow state.
 - Don't eat any processed food in the morning to avoid food coma and drowsiness. Eat near a window or outside.
 - After breakfast, go outside to increase your brain activity, cardiovascular health, mental health, and sleep. This can also helps you overcome mental fatigue and increase attention span
-- 
+- While eating breakfast and 
 
 
