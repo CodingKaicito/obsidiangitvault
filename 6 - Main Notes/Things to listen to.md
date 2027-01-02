@@ -4,7 +4,7 @@
 - Meat puppets - American rock band
 - Jawbreaker - American punk rock band
 - Quiet riot - American heavy metal band
-- 
+- a tribe called quest
 
 # Albums
 - Hit it or quit it - Riot Girl
