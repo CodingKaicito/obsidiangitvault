@@ -40,6 +40,10 @@
 - tame impala the slow rush
 - crisis like sheep led to slaughter
 - crumbsuckers life of dreams
+- cults static
+- current joys wild heart
+- dazey and the scouts maggot
+- 
 
 # Songs
 
