@@ -13,7 +13,10 @@
 - The damned damned damned
 - Death of a party girl
 - nightlife 2016
-- Survival of the
+- Survival of the fattest action pact
+- 12 rods split personalities
+- swingin utters the streets of san fransisco
+- 
 
 # Songs
 - 
