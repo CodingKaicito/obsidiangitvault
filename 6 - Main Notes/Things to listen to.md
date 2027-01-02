@@ -122,6 +122,8 @@
 - ratos de porao crucificados pelo sistema
 - reincidentes sol y rabia
 - resistance 77 thoroughbred men
+- rex orange county apricot princess
+- 
 - 
 
 # Songs
