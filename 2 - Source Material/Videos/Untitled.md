@@ -6,7 +6,7 @@
 - Take a cold shower (only needs to be about 30 seconds) to improve immune system and muscular health. It releases natural endorphins. Use it as a habit to further wake yourself up and improve self-discipline
 - The Sacred Five: Work for five minutes or longer if you want, while your dopamine is full. This is the flow state.
 - Don't eat any processed food in the morning to avoid food coma and drowsiness
-- 
+- After breakfast, go outside to increase your brain activity, cardiovascu
 - 
 
 
