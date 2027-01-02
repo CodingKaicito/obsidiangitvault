@@ -29,6 +29,7 @@
 - blood and roses same as it ever was
 - boa twilight
 - born against the rebel sound of shit and failure
+- chilifuish gambino camp
 - 
 
 # Songs
