@@ -124,6 +124,9 @@
 - resistance 77 thoroughbred men
 - rex orange county apricot princess
 - rosetta stone feels like forever
+- rude pride be true to yourself
+- rudimentary peni death to church
+- saba few good things
 - 
 - 
 
