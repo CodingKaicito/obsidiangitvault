@@ -34,6 +34,11 @@
 - Charity is a never-ending endeaver that can cause more harm than good, as it focuses on lessening the symptoms of opression, therefore sustainijg capitalism. On the other hand, social justice organizations combat the root causes of optession and finf sustainable somutions.. 
 - Providing charity and temporary houseing to the homeless, does not and will not end homelessness.
 - "... finding ways to empower people while also working towatds ending systenic injustice is the only viable path forward."
+- Even if we focused primarily on charity, it would be impossible to end suffering without stopping the root cause of the problem.
+- "... the goal is to eventually make chsiru obsoleye theough social revolution. Community itganizing is a tool we use to ensure that happens."
+- The goa of a communtiy irganization is to be fluid and disposable. Adjust your goal to the needs to the people. You can change from tackling food insecurity to picking uo trash.
+
+## Chapter 7
 - 
 
 
