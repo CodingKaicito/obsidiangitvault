@@ -102,6 +102,8 @@
 - Nastyona 2007
 - no doubt trajic kingdom
 - nujabes metaphorical music
+- ocean alley chiaruscoro
+- lil peep live forever
 - 
 
 # Songs
