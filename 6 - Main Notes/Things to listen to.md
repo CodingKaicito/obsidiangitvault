@@ -34,6 +34,9 @@
 - christ vs warhol dissent
 - ciccatriz inadaptos
 - circle jersk group sex
+- cocteau twins blue bell knoll
+- cocteau twins heaven or las vegas
+- 
 
 # Songs
 - 
