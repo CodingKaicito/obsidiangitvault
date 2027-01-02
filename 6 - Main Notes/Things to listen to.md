@@ -9,6 +9,7 @@
 - black flag
 - blvck hippe
 - codigo neurotico 
+- deftones
 
 # Albums
 - Hit it or quit it - Riot Girl
