@@ -24,6 +24,8 @@
 - new york dolls
 - newdad
 - nine inch nails
+- NOFX
+- novuelle vague
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -98,7 +100,9 @@
 - muse origin of symmetry
 - NOTA Moscow
 - Nastyona 2007
-- no doubt trajik\c \\\c\\
+- no doubt trajic kingdom
+- nujabes metaphorical music
+- 
 
 # Songs
 
