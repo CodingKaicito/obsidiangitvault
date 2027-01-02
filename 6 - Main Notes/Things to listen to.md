@@ -148,7 +148,9 @@
 - the cardigans first band on the moon
 - the chemical brothers born in the echoes
 - the coup sorry to bother you
-- the dead milkmen 
+- the dead milkmen big lizard in my backyard
+- the distillers coral fang
+- 
 - 
 
 # Songs
