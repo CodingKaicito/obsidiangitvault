@@ -15,7 +15,7 @@
 - enjoy
 - eyedress
 - germs
-- 
+- loli in early 20s
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -75,6 +75,7 @@
 - karne cruda incombustiles
 - kavnisky outrun
 - kraut an adjustment to society
+- kinoue64 nichijou shometsu
 - 
 
 # Songs
