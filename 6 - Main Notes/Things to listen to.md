@@ -153,6 +153,7 @@
 - the coup sorry to bother you
 - the dead milkmen big lizard in my backyard
 - the distillers coral fang
+- the goo goo dolls dizzy up the girl
 - 
 - 
 
