@@ -25,6 +25,7 @@
 - bad brains i against i
 - bad religion the empire strikes first
 - black midi calvacade
+- blood and roses same as it ever was
 - 
 
 # Songs
