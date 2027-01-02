@@ -104,6 +104,8 @@
 - nujabes metaphorical music
 - ocean alley chiaruscoro
 - lil peep live forever
+- operartion ivy energy
+- opposition rising aftermathemtaics
 - 
 
 # Songs
