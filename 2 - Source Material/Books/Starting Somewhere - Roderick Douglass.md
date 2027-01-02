@@ -25,7 +25,12 @@
 ## Chapter 5
 - In 2020, Anericans were suddeblt given both the time and the will to participate in social movements, leading to over 20 million participants nationwide. All of this occured despite piblix health restrictions that discouraged and criminalized socializing (a bit sus..).
 - During covid, money was being handed out to people, gicing people a glimpse kf how socialism could help America's most vulnerable. This was all while the War on Terror was happening btw. Omg it still is that's crazy. I thought Iran was a different thing but I guess its not.
-- 
+- "'Bad things' (war, pandemics, riots) go hand in hand with 'good things' (social advancement, progressive legislation, human rights). And societal changes are often imposed swiftly following chaos to precent the pendulum from swinging yoo far and toppling the nation. Progressive gains are accompanied by sognificant losses because social progress inherently requires sacrifice."
+- Times of tragedy cause citizens to question social norms, as they are forced to deviate from them.
+- The threat of revolution can presuade those in power to offer positive change, in order to prevent societal collapse.
+- American uprisings are usually prompted by regressive and violent institutions attempting to assert or reassert their power.
 
+## Chapter 6
+- 
 
 
