@@ -19,6 +19,7 @@
 - cocteau twins heaven or las vegas
 - lucki
 - cocteau twins
+- mgmt
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -83,6 +84,8 @@
 - malcolm todd sweet boy
 - maruja pain to power
 - massive attack mezzanine
+- mc5 back in the usa
+- mid-air thief crumbling
 - 
 
 # Songs
