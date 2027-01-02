@@ -23,6 +23,7 @@
 - minor threat
 - new york dolls
 - newdad
+- nine inch nails
 
 # Albums
 - Hit it or quit it - Riot Girl
