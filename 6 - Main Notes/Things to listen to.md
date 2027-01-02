@@ -98,7 +98,7 @@
 - muse origin of symmetry
 - NOTA Moscow
 - Nastyona 2007
-- 
+- no doubt trajik\c \\\c\\
 
 # Songs
 
