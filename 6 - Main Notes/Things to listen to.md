@@ -15,8 +15,10 @@
 - enjoy
 - eyedress
 - germs
-- loli in early 20s
+- loli in early 20s- cocteau twins blue bell knoll
+- cocteau twins heaven or las vegas
 - lucki
+- cocteau twins
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -43,8 +45,6 @@
 - christ vs warhol dissent
 - ciccatriz inadaptos
 - circle jersk group sex
-- cocteau twins blue bell knoll
-- cocteau twins heaven or las vegas
 - tame impala the slow rush
 - crisis like sheep led to slaughter
 - crumbsuckers life of dreams
