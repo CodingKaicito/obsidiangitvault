@@ -135,7 +135,10 @@
 - social distortion mommys little monster
 - soda stereo cancion animal
 - sonic youth dirty
-- soziedad alkoholika
+- soziedad alkoholika - tiempos oscuros
+- spiritualized laides and gentlemen we are floating in space
+- stage bottles sometimes anti social always anti fascist
+- 
 - 
 
 # Songs
