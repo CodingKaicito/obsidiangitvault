@@ -24,7 +24,7 @@
 - anti-nowhere league we are the league
 - bad brains i against i
 - bad religion the empire strikes first
-- bikini kill rejecvt all american
+- black midi calvacade
 - 
 
 # Songs
