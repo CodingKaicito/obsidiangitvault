@@ -21,6 +21,8 @@
 - cocteau twins
 - mgmt
 - minor threat
+- new york dolls
+- newdad
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -94,6 +96,7 @@
 - mudrat social cohesion
 - muse origin of symmetry
 - NOTA Moscow
+- Nastyona 2007
 - 
 
 # Songs
