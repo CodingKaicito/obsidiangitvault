@@ -14,6 +14,7 @@
 - ekkstacy
 - enjoy
 - eyedress
+- germs
 - 
 
 # Albums
@@ -55,6 +56,7 @@
 - eskorbuto anti todo
 - esprit 200 electronics
 - fang landshark
+- gang of four entertainment
 - 
 
 # Songs
