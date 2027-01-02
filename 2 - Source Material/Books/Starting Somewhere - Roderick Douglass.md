@@ -23,3 +23,9 @@
 - If you want to be a revolutionary, don't get hung up on a sacrifice trip. Do good work, break the law, and then transition into a more chill lifestyle before you become big enough to fail, unless the revolution is actually on edge, which is super unlikely. Then you can help preserve the community.
 
 ## Chapter 5
+- In 2020, Anericans were suddeblt given both the time and the will to participate in social movements, leading to over 20 million participants nationwide. All of this occured despite piblix health restrictions that discouraged and criminalized socializing (a bit sus..).
+- During covid, money was being handed out to people, gicing people a glimpse kf how socialism could help America's most vulnerable. This was all while the War on Terror was happening btw. Omg it still is that's crazy. I thought Iran was a different thing but I guess its not.
+- 
+
+
+
