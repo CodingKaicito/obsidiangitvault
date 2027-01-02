@@ -11,6 +11,7 @@
 - codigo neurotico 
 - deftones
 - desert sand feels warm at night 
+- ekkstacy
 
 # Albums
 - Hit it or quit it - Riot Girl
