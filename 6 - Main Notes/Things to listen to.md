@@ -142,6 +142,9 @@
 - system of a down toxicity
 - the backseat lovers when we were friends
 - the business suburban rebels
+- the cardigans first band on the moon
+- the chemical brothers born in the echoes
+- 
 - 
 
 # Songs
