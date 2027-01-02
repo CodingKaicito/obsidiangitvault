@@ -138,6 +138,7 @@
 - soziedad alkoholika - tiempos oscuros
 - spiritualized laides and gentlemen we are floating in space
 - stage bottles sometimes anti social always anti fascist
+- suicidal tendencies how will i laugh tomorrow when i cant even smile today
 - 
 - 
 
