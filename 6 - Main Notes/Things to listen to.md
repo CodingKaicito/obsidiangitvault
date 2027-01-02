@@ -32,6 +32,8 @@
 - puzzle
 - sual williams
 - the clash (other than london calling)
+- the cramps
+- the cure
 - 
 - 
 # Albums
@@ -146,7 +148,7 @@
 - the cardigans first band on the moon
 - the chemical brothers born in the echoes
 - the coup sorry to bother you
-- 
+- the dead milkmen 
 - 
 
 # Songs
