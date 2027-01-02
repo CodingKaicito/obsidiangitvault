@@ -20,6 +20,7 @@
 - lucki
 - cocteau twins
 - mgmt
+- minor threat
 
 # Albums
 - Hit it or quit it - Riot Girl
@@ -86,6 +87,7 @@
 - massive attack mezzanine
 - mc5 back in the usa
 - mid-air thief crumbling
+- mindless self indulgence youll rebel to anything
 - 
 
 # Songs
