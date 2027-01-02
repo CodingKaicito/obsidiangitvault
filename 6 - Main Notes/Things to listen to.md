@@ -74,6 +74,8 @@
 - kaka de luxe las concionas medetitas
 - karne cruda incombustiles
 - kavnisky outrun
+- kraut an adjustment to society
+- 
 
 # Songs
 
