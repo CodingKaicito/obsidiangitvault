@@ -51,6 +51,8 @@
 - ekatarina velika llubav 
 - enigma 1990 mcmxc ad
 - eskorbuto anti todo
+- esprit 200 electronics
+- 
 
 # Songs
 
