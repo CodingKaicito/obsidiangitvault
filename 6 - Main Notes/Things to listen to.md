@@ -1,0 +1,139 @@
+# Artists
+- The sonics - American garage rock band
+- The boredoms - Japanese rock band
+- Meat puppets - American rock band
+- Jawbreaker - American punk rock band
+- Quiet riot - American heavy metal band
+- a tribe called quest
+- bikini kill
+- black flag
+- blvck hippe
+- codigo neurotico 
+- deftones
+- desert sand feels warm at night 
+- ekkstacy
+- enjoy
+- eyedress
+- germs
+- loli in early 20s- cocteau twins blue bell knoll
+- cocteau twins heaven or las vegas
+- lucki
+- cocteau twins
+- mgmt
+- minor threat
+- new york dolls
+- newdad
+- nine inch nails
+- NOFX
+- novuelle vague
+- portishead
+- primus
+- propgandhi
+- puzzle
+- sual williams
+- 
+- 
+# Albums
+- Hit it or quit it - Riot Girl
+- Deep six compilation 
+- Step on a bug - U-men
+- The damned damned damned
+- Death of a party girl tv girl
+- nightlife 2016
+- Survival of the fattest action pact
+- 12 rods split personalities
+- swingin utters the streets of san fransisco
+- a great pile of leaves the fiery works
+- Agen orange living in darkness
+- whos been sleeping in my brain alien sex friend
+- anti-nowhere league we are the league
+- bad brains i against i
+- bad religion the empire strikes first
+- black midi calvacade
+- blood and roses same as it ever was
+- boa twilight
+- born against the rebel sound of shit and failure
+- chilifuish gambino camp
+- chris issak heart shaoped world
+- christ vs warhol dissent
+- ciccatriz inadaptos
+- circle jersk group sex
+- tame impala the slow rush
+- crisis like sheep led to slaughter
+- crumbsuckers life of dreams
+- cults static
+- current joys wild heart
+- dazey and the scouts maggot
+- earth crisis firestorm
+- ekatarina velika llubav 
+- enigma 1990 mcmxc ad
+- eskorbuto anti todo
+- esprit 200 electronics
+- fang landshark
+- gang of four entertainment
+- glass animals ho ]w to be a human being
+- grimes visions
+- hole celebrity skin
+- home odyssey
+- horro vacui in darkness you will feel alirhgt
+- hum youd prefer an asteronaut
+- i monster neverroden
+- incubus make youirself
+- insvisible el jardin de los presentes
+- invsn i dreamt music
+- jaco pastorious big band word of mouth revisited
+- janes addiction ritual de lo habitual
+- joji ballads 1
+- joy division unknown pleasures
+- kaka de luxe las concionas medetitas
+- karne cruda incombustiles
+- kavnisky outrun
+- kraut an adjustment to society
+- kinoue64 nichijou shometsu
+- london after midngiht - violent acts of beauty
+- MDC Now more than ever
+- Machine girl - wlfgrl
+- malcolm todd sweet boy
+- maruja pain to power
+- massive attack mezzanine
+- mc5 back in the usa
+- mid-air thief crumbling
+- mindless self indulgence youll rebel to anything
+- miraidempa therapy
+- modest mouse this is a long drive for someone with nothing to think about
+- moron police the propoganda machine
+- mudrat social cohesion
+- muse origin of symmetry
+- NOTA Moscow
+- Nastyona 2007
+- no doubt trajic kingdom
+- nujabes metaphorical music
+- ocean alley chiaruscoro
+- lil peep live forever
+- operartion ivy energy
+- opposition rising aftermathemtaics
+- pennywise land of the free
+- pink floyd meddle
+- pixies surfer rosa
+- poison idea darby crash rides again
+- porcupine tree fear of a blank planet
+- punch nothing lasts
+- rip no te muevas
+- radiohead in rainbows disk 2, pablo honey, hail to the thief
+- ratos de porao crucificados pelo sistema
+- reincidentes sol y rabia
+- resistance 77 thoroughbred men
+- rex orange county apricot princess
+- rosetta stone feels like forever
+- rude pride be true to yourself
+- rudimentary peni death to church
+- saba few good things
+- scarlets remains the palest gray
+- sidney gish no gods allowed
+- slayer undisputed attitude
+- slowdive souvlaki
+- 
+- 
+
+# Songs
+
